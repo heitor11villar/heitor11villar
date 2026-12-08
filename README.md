@@ -8,6 +8,8 @@
 
 **Engineer | Researcher | Entrepreneur | AI Solution Architect**
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Heitor%20Villar-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/heitor-villar-681a0424/)
+
 I'm passionate about turning knowledge into solutions, connecting engineering, artificial intelligence, cognitive science and human development.
 
 I believe the real value of technology lies not only in its ability to generate knowledge, but in its ability to transform behaviors and realities.
@@ -71,6 +73,8 @@ Decisions must transform behaviors.**
 
 📍 Curitiba, Paraná — Brazil 🇧🇷
 
+💼 Let's connect on [LinkedIn](https://www.linkedin.com/in/heitor-villar-681a0424/)
+
 <br>
 
 ---
@@ -81,6 +85,8 @@ Decisions must transform behaviors.**
 # 👋 Olá, eu sou Heitor Villar
 
 **Engenheiro | Pesquisador | Empreendedor | AI Solution Architect**
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Heitor%20Villar-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/heitor-villar-681a0424/)
 
 Sou apaixonado por transformar conhecimento em soluções, conectando engenharia, inteligência artificial, ciência cognitiva e desenvolvimento humano.
 
@@ -138,6 +144,8 @@ Compreensão precisa orientar decisões.<br>
 Decisões precisam transformar comportamentos.**
 
 📍 Curitiba, Paraná — Brasil 🇧🇷
+
+💼 Vamos nos conectar no [LinkedIn](https://www.linkedin.com/in/heitor-villar-681a0424/)
 
 ---
 
