@@ -16,7 +16,7 @@ I believe the true value of technology lies in its ability to turn knowledge int
 
 ## 🚀 About me
 
-- Founder and CEO of **Ebbi Edu**, an educational technology startup.
+- Founder and CEO of **[Ebbi Edu](https://www.ebbi.com.br)**, an educational technology startup.
 - Experience managing technological innovation projects at the startup **[Inorftive](https://www.inorftive.com)**.
 - Researcher in Manufacturing Engineering at **UFPR** (Federal University of Paraná).
 - Extensive professional experience in industrial management, logistics and operational excellence.
@@ -42,7 +42,7 @@ I believe the true value of technology lies in its ability to turn knowledge int
 
 ## 🚀 Entrepreneurship and innovation
 
-### Ebbi Edu | EdTech & AI
+### [Ebbi Edu](https://www.ebbi.com.br) | EdTech & AI
 
 Building a learning ecosystem that integrates artificial intelligence, cognitive science and evidence-based educational methodologies.
 
@@ -107,7 +107,7 @@ Acredito que o verdadeiro valor da tecnologia está na sua capacidade de transfo
 
 ## 🚀 Sobre mim
 
-- Fundador e CEO da **Ebbi Edu**, startup de tecnologia educacional.
+- Fundador e CEO da **[Ebbi Edu](https://www.ebbi.com.br)**, startup de tecnologia educacional.
 - Experiência em gestão de projetos de inovação tecnológica na startup **[Inorftive](https://www.inorftive.com)**.
 - Pesquisador em Engenharia de Manufatura pela **UFPR**.
 - Profissional com ampla experiência em gestão industrial, logística e excelência operacional.
@@ -126,7 +126,7 @@ Acredito que o verdadeiro valor da tecnologia está na sua capacidade de transfo
 
 ## 🚀 Empreendedorismo e inovação
 
-### Ebbi Edu | EdTech & AI
+### [Ebbi Edu](https://www.ebbi.com.br) | EdTech & AI
 
 Desenvolvimento de um ecossistema de aprendizagem que integra inteligência artificial, ciência cognitiva e metodologias educacionais baseadas em evidências.
 
