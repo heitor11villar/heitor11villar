@@ -17,7 +17,7 @@ I believe the true value of technology lies in its ability to turn knowledge int
 ## 🚀 About me
 
 - Founder and CEO of **Ebbi Edu**, an educational technology startup.
-- Experience managing technological innovation projects at the startup **Inorftive**.
+- Experience managing technological innovation projects at the startup **[Inorftive](https://www.inorftive.com)**.
 - Researcher in Manufacturing Engineering at **UFPR** (Federal University of Paraná).
 - Extensive professional experience in industrial management, logistics and operational excellence.
 - Developer of methodologies and architectures for artificial intelligence agents.
@@ -50,7 +50,7 @@ Our central question:
 
 > How can artificial intelligence help us turn knowledge into behavior?
 
-### Inorftive | DeepTech & Materials Science
+### [Inorftive](https://www.inorftive.com) | DeepTech & Materials Science
 
 Experience managing research, development and technological innovation projects, connecting scientific knowledge, materials engineering and industrial applications.
 
@@ -108,7 +108,7 @@ Acredito que o verdadeiro valor da tecnologia está na sua capacidade de transfo
 ## 🚀 Sobre mim
 
 - Fundador e CEO da **Ebbi Edu**, startup de tecnologia educacional.
-- Experiência em gestão de projetos de inovação tecnológica na startup **Inorftive**.
+- Experiência em gestão de projetos de inovação tecnológica na startup **[Inorftive](https://www.inorftive.com)**.
 - Pesquisador em Engenharia de Manufatura pela **UFPR**.
 - Profissional com ampla experiência em gestão industrial, logística e excelência operacional.
 - Desenvolvedor de metodologias e arquiteturas de agentes de inteligência artificial.
@@ -134,7 +134,7 @@ Nossa pergunta central:
 
 > Como a inteligência artificial pode nos ajudar a transformar conhecimento em comportamento?
 
-### Inorftive | DeepTech & Materials Science
+### [Inorftive](https://www.inorftive.com) | DeepTech & Materials Science
 
 Experiência em gestão de projetos de pesquisa, desenvolvimento e inovação tecnológica, conectando conhecimento científico, engenharia de materiais e aplicações industriais.
 
