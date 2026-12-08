@@ -9,8 +9,8 @@
 **Engineer | Researcher | Entrepreneur | AI Solution Architect**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Heitor%20Villar-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/heitor-villar-681a0424/)
-[![Ebbi Edu](https://img.shields.io/badge/Ebbi%20Edu-atendimento%40ebbi.com.br-EA4335?style=flat-square&logo=maildotru&logoColor=white)](mailto:atendimento@ebbi.com.br)
-[![Inorftive](https://img.shields.io/badge/Inorftive-heitor.villar%40inorftive.com-EA4335?style=flat-square&logo=maildotru&logoColor=white)](mailto:heitor.villar@inorftive.com)
+[![Ebbi Edu](https://img.shields.io/badge/Ebbi%20Edu-atendimento%40ebbi.com.br-EA4335?style=flat-square)](mailto:atendimento@ebbi.com.br)
+[![Inorftive](https://img.shields.io/badge/Inorftive-heitor.villar%40inorftive.com-EA4335?style=flat-square)](mailto:heitor.villar@inorftive.com)
 
 I'm passionate about connecting different fields of knowledge to build innovative solutions, integrating engineering, artificial intelligence, cognitive science and human development.
 
@@ -104,8 +104,8 @@ Behaviors transform realities.**
 **Engenheiro | Pesquisador | Empreendedor | AI Solution Architect**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Heitor%20Villar-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/heitor-villar-681a0424/)
-[![Ebbi Edu](https://img.shields.io/badge/Ebbi%20Edu-atendimento%40ebbi.com.br-EA4335?style=flat-square&logo=maildotru&logoColor=white)](mailto:atendimento@ebbi.com.br)
-[![Inorftive](https://img.shields.io/badge/Inorftive-heitor.villar%40inorftive.com-EA4335?style=flat-square&logo=maildotru&logoColor=white)](mailto:heitor.villar@inorftive.com)
+[![Ebbi Edu](https://img.shields.io/badge/Ebbi%20Edu-atendimento%40ebbi.com.br-EA4335?style=flat-square)](mailto:atendimento@ebbi.com.br)
+[![Inorftive](https://img.shields.io/badge/Inorftive-heitor.villar%40inorftive.com-EA4335?style=flat-square)](mailto:heitor.villar@inorftive.com)
 
 Sou apaixonado por conectar diferentes áreas do conhecimento para desenvolver soluções inovadoras, integrando engenharia, inteligência artificial, ciência cognitiva e desenvolvimento humano.
 
